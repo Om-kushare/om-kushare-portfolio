@@ -1,1 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Om Kushare - Full Stack Java Developer Portfolio">
+  <title>Om Kushare | Full Stack Java Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="#home">OK<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
 
+  <main>
+    <section id="home" class="hero container">
+      <div class="hero-content">
+        <p class="eyebrow">FULL STACK JAVA DEVELOPER</p>
+        <h1>Hi, I'm <span>Om Kushare</span></h1>
+        <h2>I build practical web applications with Java & Spring.</h2>
+        <p class="hero-text">
+          Motivated Full Stack Java Developer with hands-on experience in Java,
+          Spring Boot, Spring MVC, JDBC, MySQL, HTML, CSS, Bootstrap and JavaScript.
+        </p>
+        <div class="hero-buttons">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+        <div class="quick-links">
+          <a href="mailto:omkushare29@gmail.com">✉ Email</a>
+          <a href="https://github.com/om-kushare" target="_blank" rel="noopener">⌘ GitHub</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener">in LinkedIn</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="code-window">
+          <div class="window-bar"><i></i><i></i><i></i></div>
+          <pre><code><span class="purple">class</span> <span class="blue">Developer</span> {
+  <span class="purple">String</span> name = <span class="green">"Om Kushare"</span>;
+  <span class="purple">String</span> role =
+    <span class="green">"Full Stack Java Developer"</span>;
+
+  <span class="purple">void</span> <span class="blue">build</span>() {
+    learn();
+    code();
+    solveProblems();
+  }
+}</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <div class="section-heading">
+        <p class="eyebrow">01 — ABOUT</p>
+        <h2>Turning ideas into working software.</h2>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>
+            I am a Full Stack Java Developer focused on building clean, responsive
+            and database-driven web applications. I enjoy understanding problems,
+            designing solutions and improving my development skills through hands-on projects.
+          </p>
+          <p>
+            I completed a Java Full Stack Developer internship at Creazione Software Pvt. Ltd.,
+            Pune, where I worked with Spring Boot, Spring MVC, JPA, MySQL, REST APIs,
+            authentication, Git and Postman.
+          </p>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>2026</strong><span>M.Sc. Computer Science</span></div>
+          <div class="stat"><strong>2025–26</strong><span>Java Full Stack Internship</span></div>
+          <div class="stat"><strong>2+</strong><span>Major Projects</span></div>
+          <div class="stat"><strong>Java</strong><span>Primary Backend</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">02 — SKILLS</p>
+          <h2>My technical toolkit.</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="icon">☕</div>
+            <h3>Programming</h3>
+            <p>Java, JavaScript, HTML5, CSS3, SQL</p>
+          </article>
+          <article class="skill-card">
+            <div class="icon">🌱</div>
+            <h3>Backend & Frameworks</h3>
+            <p>Spring Boot, Spring MVC, Spring JDBC, JPA, JDBC</p>
+          </article>
+          <article class="skill-card">
+            <div class="icon">🗄️</div>
+            <h3>Database</h3>
+            <p>MySQL, PL/SQL</p>
+          </article>
+          <article class="skill-card">
+            <div class="icon">🛠️</div>
+            <h3>Tools</h3>
+            <p>Git, GitHub, Maven, Postman, JUnit, Jira, Eclipse, STS, VS Code</p>
+          </article>
+        </div>
+        <div class="skill-tags">
+          <span>Spring MVC</span><span>Spring Boot</span><span>REST APIs</span>
+          <span>MySQL</span><span>Git</span><span>Postman</span><span>Maven</span>
+          <span>Bootstrap</span><span>JSP</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section container">
+      <div class="section-heading">
+        <p class="eyebrow">03 — EXPERIENCE</p>
+        <h2>Internship experience.</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="date">DEC 2025 — MAY 2026</span>
+            <h3>Java Full Stack Developer Intern</h3>
+            <h4>Creazione Software Pvt. Ltd. · Pune</h4>
+            <ul>
+              <li>Developed Java web applications using Spring Boot, Spring MVC, JPA and MySQL.</li>
+              <li>Built REST APIs and implemented CRUD operations following MVC architecture.</li>
+              <li>Worked on authentication and database integration.</li>
+              <li>Tested APIs using Postman and used Git for version control.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">04 — PROJECTS</p>
+          <h2>Things I've built.</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card featured">
+            <div class="project-top">
+              <span class="project-number">01</span>
+              <span class="project-type">FULL STACK</span>
+            </div>
+            <h3>Goods Transport Network</h3>
+            <p>
+              A web-based logistics management system for customer bookings,
+              driver assignments and vehicle records.
+            </p>
+            <ul>
+              <li>Role-based Admin, Driver and Customer modules.</li>
+              <li>Vehicle registration, booking and status tracking.</li>
+              <li>Spring MVC architecture with Spring JDBC and MySQL.</li>
+              <li>Responsive JSP interface using HTML, CSS and Bootstrap.</li>
+            </ul>
+            <div class="project-tags"><span>Java</span><span>Spring MVC</span><span>Spring JDBC</span><span>MySQL</span><span>JSP</span><span>Bootstrap</span></div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">02</span>
+              <span class="project-type">WEB APP</span>
+            </div>
+            <h3>Hotel Management System</h3>
+            <p>
+              A responsive hotel management application featuring booking,
+              registration and billing modules.
+            </p>
+            <ul>
+              <li>Responsive frontend with HTML, CSS, Bootstrap and JavaScript.</li>
+              <li>Room availability and customer record management.</li>
+              <li>Invoice generation and JDBC/MySQL integration.</li>
+            </ul>
+            <div class="project-tags"><span>Java</span><span>JDBC</span><span>MySQL</span><span>JavaScript</span><span>Bootstrap</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section container">
+      <div class="section-heading">
+        <p class="eyebrow">05 — EDUCATION</p>
+        <h2>Academic background.</h2>
+      </div>
+      <div class="education-list">
+        <article>
+          <span class="year">2024 — 2026</span>
+          <div><h3>Master of Computer Science (M.Sc.)</h3><p>K.K. Wagh Arts, Commerce, Science and Computer Science College, Chandori</p><strong>CGPA: 7.20</strong></div>
+        </article>
+        <article>
+          <span class="year">2021 — 2024</span>
+          <div><h3>Bachelor of Computer Science (B.Sc.)</h3><p>K.K. Wagh Arts, Commerce, Science and Computer Science College, Kakasaheb Nagar, Ranwad</p><strong>CGPA: 8.25</strong></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container contact-box">
+        <div>
+          <p class="eyebrow">06 — CONTACT</p>
+          <h2>Let's build something useful.</h2>
+          <p>I'm looking for opportunities where I can apply my skills, continue learning and grow as a developer.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn primary" href="mailto:omkushare29@gmail.com">Email Me</a>
+          <a class="btn secondary" href="https://github.com/om-kushare" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Om Kushare. Built with HTML, CSS & JavaScript.</p>
+  </footer>
+
+  <button id="topBtn" class="top-btn" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
